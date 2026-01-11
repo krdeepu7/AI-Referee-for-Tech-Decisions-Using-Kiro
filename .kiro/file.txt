@@ -1,0 +1,45 @@
+Help me in User gives:
+
+A problem
+Options (2–5)
+Constraints / priorities
+Your tool outputs:
+Side-by-side comparison
+Pros & cons per option
+Trade-off explanation
+Final recommendation + reasoning
+“When NOT to use this option”
+
+I understand you want help creating a decision-making tool that takes a problem and options from users, then provides structured analysis and recommendations. Let me build this for you.
+
+I'll create a decision analysis tool that takes a problem and options, then outputs structured comparisons and recommendations. Let me build this as a web application with both frontend and backend components.
+
+I've built a comprehensive Decision Analyzer tool that matches your requirements exactly. Here's what it provides:
+
+## Input Structure
+- **Problem statement**: Clear description of the decision
+- **Options (2-5)**: Each with name, description, and key attributes (cost, time, scalability, maintenance, risk)
+- **Constraints**: Budget limits, timeline requirements, technical constraints
+- **Priorities**: What matters most in the decision
+
+## Output Features
+- **Side-by-side comparison**: Visual grid showing all options with scores
+- **Pros & cons per option**: Automatically generated based on attributes and priorities
+- **Trade-off explanations**: Clear understanding of what you gain/lose with each choice
+- **Final recommendation**: Top-scoring option with detailed reasoning
+- **"When NOT to use"**: Specific scenarios where each option isn't suitable
+- **Confidence level**: High/Medium/Low based on score gaps between options
+
+## Key Features
+- **Scoring algorithm**: Weighs pros/cons against priorities and constraints
+- **Responsive design**: Works on desktop and mobile
+- **Real-time analysis**: Instant results via REST API
+- **Visual indicators**: Recommended option clearly highlighted
+- **Structured output**: Easy to scan and understand
+
+To get started:
+1. Run `cd Backend && npm install && npm start` (port 3001)
+2. Run `cd Frontend && npm install && npm start` (port 3000)
+3. Open http://localhost:3000 and start analyzing decisions
+
+The tool handles everything from simple binary choices to complex multi-criteria decisions with up to 5 options, providing the structured analysis format you specified.
